@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "339827011482",
+    "project_id": "sk-project-16921",
+    "storage_bucket": "sk-project-16921.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339827011482:android:3a87a956822799adc75423",
+        "android_client_info": {
+          "package_name": "com.example.smart_city"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "339827011482-ha7f0s9jturmek9ctjuj6imfb3dkhn7p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKWx_TN_5Ecm2XZPbtQACv6Q6S5KPedNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "339827011482-ha7f0s9jturmek9ctjuj6imfb3dkhn7p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1 @@
+D:\AndroidStudioProjects\smart_city\build\app\intermediates\cxx\RelWithDebInfo\201u1j38\obj\x86

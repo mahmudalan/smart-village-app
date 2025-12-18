@@ -1,0 +1,2 @@
+D:/AndroidStudioProjects/smart_city/android/app/.cxx/RelWithDebInfo/201u1j38/x86/CMakeFiles/edit_cache.dir
+D:/AndroidStudioProjects/smart_city/android/app/.cxx/RelWithDebInfo/201u1j38/x86/CMakeFiles/rebuild_cache.dir

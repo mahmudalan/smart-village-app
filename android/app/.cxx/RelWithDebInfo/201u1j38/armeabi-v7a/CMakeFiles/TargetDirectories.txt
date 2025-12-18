@@ -1,0 +1,2 @@
+D:/AndroidStudioProjects/smart_city/android/app/.cxx/RelWithDebInfo/201u1j38/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/AndroidStudioProjects/smart_city/android/app/.cxx/RelWithDebInfo/201u1j38/armeabi-v7a/CMakeFiles/rebuild_cache.dir
